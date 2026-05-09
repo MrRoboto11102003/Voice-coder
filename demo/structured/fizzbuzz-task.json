@@ -1,0 +1,16 @@
+{
+  "taskType": "code_change",
+  "language": "TypeScript",
+  "userGoal": "Create a simple TypeScript command-line FizzBuzz program.",
+  "constraints": [
+    "Print values from 1 through 100.",
+    "Print one value per line.",
+    "Print Fizz for multiples of 3.",
+    "Print Buzz for multiples of 5.",
+    "Print FizzBuzz for multiples of both 3 and 5.",
+    "Keep the implementation simple."
+  ],
+  "codexPrompt": "Create a simple TypeScript command-line FizzBuzz program in this repository. It should print values from 1 through 100, one value per line. Multiples of 3 should print Fizz, multiples of 5 should print Buzz, and multiples of both 3 and 5 should print FizzBuzz. Keep the implementation simple. Add or update the minimal project files needed to run it, and do not push, merge, or switch branches.",
+  "riskLevel": "low",
+  "requiresConfirmation": false
+}
